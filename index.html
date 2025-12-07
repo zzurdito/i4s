@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- =========================================================
+         METADATOS BÁSICOS
+    ========================================================== -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>i4s · Modernización de ERPs y aplicaciones de gestión</title>
+
+    <!-- Enlace al archivo de estilos externo -->
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page">
+
+    <!-- =========================================================
+         HTML (ESTRUCTURA)
+    ========================================================== -->
+
+    <!-- //cabecera -->
+    <header class="top-bar">
+        <div class="top-bar-inner">
+            <div class="top-bar-left">
+                <div class="logo-mark">i4s</div>
+                <div>
+                    <div class="logo-text-main">i4s</div>
+                    <div class="logo-text-sub">Integración for Sistemas</div>
+                </div>
+            </div>
+
+            <nav class="top-bar-nav">
+                <a href="#overview" class="top-bar-link">Servicios</a>
+                <a href="#tour" class="top-bar-link">Cómo trabajamos</a>
+                <a href="#download" class="top-bar-link">Tecnología</a>
+                <a href="#pricing" class="top-bar-link">Formas de trabajo</a>
+                <a href="#faq" class="top-bar-link">FAQ</a>
+                <button class="top-bar-link top-bar-link--outline">Área cliente</button>
+                <button class="top-bar-link top-bar-link--primary">Pedir diagnóstico</button>
+            </nav>
+
+            <button class="top-bar-menu-toggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <!-- //menu móvil -->
+        <nav class="mobile-nav">
+            <a href="#overview">Servicios</a>
+            <a href="#tour">Cómo trabajamos</a>
+            <a href="#download">Tecnología</a>
+            <a href="#pricing">Formas de trabajo</a>
+            <a href="#faq">Preguntas frecuentes</a>
+            <a href="#" class="mobile-nav-cta">Área cliente</a>
+            <a href="#" class="mobile-nav-cta">Pedir diagnóstico</a>
+        </nav>
+    </header>
+
+    <!-- //banner -->
+    <main>
+        <section class="hero">
+            <div class="wrapper">
+                <div class="hero-grid fade-in-up">
+                    <div>
+                        <div class="hero-pretitle">
+                            <span class="hero-pretag">Especialistas</span>
+                            <span>Modernización de ERPs y software de gestión</span>
+                        </div>
+
+                        <h1 class="hero-title">
+                            Actualizamos tu ERP sin parar tu negocio
+                        </h1>
+
+                        <p class="hero-subtitle">
+                            Modernizamos aplicaciones de gestión hechas a medida, las llevamos a web y las
+                            conectamos con tu entorno corporativo (SSO, multiempresa, auditoría, cuadros de
+                            mando) sin perder el control de tus datos ni la lógica de negocio que te hace único.
+                        </p>
+
+                        <div class="hero-cta-row">
+                            <button class="btn btn--primary">
+                                Pedir diagnóstico gratuito
+                            </button>
+                            <button class="btn btn--ghost">
+                                Ver cómo trabajamos
+                            </button>
+                        </div>
+
+                        <p class="hero-note">
+                            Revisamos tu aplicación actual y te proponemos un plan de modernización por fases,
+                            sin grandes paradas ni sobresaltos para tus usuarios.
+                        </p>
+
+                        <div class="hero-badges">
+                            <span class="hero-badge">ERP a medida · 100% web</span>
+                            <span class="hero-badge">Multiempresa y delegaciones</span>
+                            <span class="hero-badge">SSO, 2FA y auditoría completa</span>
+                        </div>
+                    </div>
+
+                    <!-- Simulación de la app -->
+                    <div>
+                        <div class="hero-card">
+                            <div class="hero-fade-circle"></div>
+                            <div class="hero-card-header">
+                                <div class="hero-card-title">Vista de tu nuevo ERP</div>
+                                <div class="hero-card-dots">
+                                    <span class="hero-card-dot"></span>
+                                    <span class="hero-card-dot"></span>
+                                    <span class="hero-card-dot"></span>
+                                </div>
+                            </div>
+                            <div class="hero-card-body">
+                                <div class="hero-mail-row">
+                                    <div class="hero-mail-pill"></div>
+                                    <div class="hero-mail-pill-small"></div>
+                                </div>
+                                <div class="hero-mail-row">
+                                    <div class="hero-mail-pill" style="opacity: 0.55;"></div>
+                                    <div class="hero-mail-pill-small" style="width: 55%;"></div>
+                                </div>
+                                <div class="hero-mail-row">
+                                    <div class="hero-mail-pill" style="opacity: 0.4;"></div>
+                                    <div class="hero-mail-pill-small" style="width: 40%;"></div>
+                                </div>
+                                <div class="hero-card-footer">
+                                    <div class="hero-chip">Cuadro de mando</div>
+                                    <div class="hero-chip">Agenda y recursos</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- //sub-navegación -->
+        <nav class="subnav">
+            <div class="subnav-inner">
+                <button class="subnav-link subnav-link--active" data-scroll-target="#overview">Servicios</button>
+                <button class="subnav-link" data-scroll-target="#tour">Proceso de modernización</button>
+                <button class="subnav-link" data-scroll-target="#download">Tecnología y entornos</button>
+                <button class="subnav-link" data-scroll-target="#pricing">Formas de trabajo</button>
+                <button class="subnav-link" data-scroll-target="#faq">Preguntas frecuentes</button>
+            </div>
+        </nav>
+
+        <!-- //tabs ventajas -->
+        <section id="overview" class="section">
+            <div class="wrapper">
+                <div class="section-heading fade-in-up">
+                    <div class="section-eyebrow">Servicios i4s</div>
+                    <h2 class="section-title">Modernización de tu ERP y aplicaciones de gestión</h2>
+                    <p class="section-subtitle">
+                        Trabajamos con empresas que dependen de su software de gestión y necesitan que siga
+                        respondiendo durante los próximos años. Rehacemos módulos clave de tu ERP en semanas,
+                        no en años, manteniendo la lógica de negocio y añadiendo seguridad, automatización y
+                        cuadros de mando donde realmente aportan valor.
+                    </p>
+                </div>
+
+                <div class="tabs fade-in-up">
+                    <div class="tabs-header">
+                        <button class="tab-btn tab-btn--active" data-tab="t1">Todo tu negocio en un solo lugar</button>
+                        <button class="tab-btn" data-tab="t2">Multiempresa y delegaciones</button>
+                        <button class="tab-btn" data-tab="t3">Automatización de procesos</button>
+                        <button class="tab-btn" data-tab="t4">Seguridad y cumplimiento</button>
+                    </div>
+
+                    <div class="tabs-body">
+                        <!-- Panel 1 -->
+                        <div class="tab-panel tab-panel--active" data-tab-panel="t1">
+                            <h3>Centraliza procesos, datos y decisiones</h3>
+                            <p class="section-subtitle">
+                                Pasamos tu ERP a una plataforma web moderna que unifica módulos, elimina excels
+                                dispersos y facilita que cada rol tenga exactamente la información que necesita,
+                                con dashboards, filtros avanzados y vistas adaptadas al día a día.
+                            </p>
+                            <ul class="feature-list">
+                                <li>
+                                    <span class="feature-dot"></span>
+                                    <span>Cuadros de mando con KPIs para dirección y responsables de área.</span>
+                                </li>
+                                <li>
+                                    <span class="feature-dot"></span>
+                                    <span>Listados potentes con filtros, búsquedas y exportaciones a medida.</span>
+                                </li>
+                                <li>
+                                    <span class="feature-dot"></span>
+                                    <span>Calendarios integrados para citas, recursos y planificación operativa.</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Panel 2 -->
+                        <div class="tab-panel" data-tab-panel="t2">
+                            <h3>Un ERP para todo tu grupo</h3>
+                            <p class="section-subtitle">
+                                Una única plataforma para varias empresas, delegaciones o municipios, cada una
+                                con sus datos aislados, políticas independientes y cuadros de mando propios,
+                                ideal para grupos empresariales, franquicias y administraciones públicas.
+                            </p>
+                            <ul class="feature-list">
+                                <li>
+                                    <span class="feature-dot"></span>
+                                    <span>Multiempresa y multidelegación con separación lógica de datos.</span>
+                                </li>
+                                <li>
+                                    <span class="feature-dot"></span>
+                                    <span>Soporte multiesquema y multidatabase según tu arquitectura.</span>
+                                </li>
+                                <li>
+                                    <span class="feature-dot"></span>
+                                    <span>Vistas agregadas para dirección y vistas acotadas por centro o empresa.</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Panel 3 -->
+                        <div class="tab-panel" data-tab-panel="t3">
+                            <h3>Que el sistema trabaje por ti</h3>
+                            <p class="section-subtitle">
+                                Automatizamos cierres, facturación periódica, avisos de vencimientos e
+                                integraciones nocturnas. Lo que hoy haces a mano pasa a ser automático, con
+                                tareas programadas y notificaciones cuando ocurre algo importante.
+                            </p>
+                            <ul class="feature-list">
+                                <li>
+                                    <span class="feature-dot"></span>
+                                    <span>Tareas programadas (Quartz) para procesos periódicos críticos.</span>
+                                </li>
+                                <li>
+                                    <span class="feature-dot"></span>
+                                    <span>Alertas y correos automáticos ante cambios relevantes o incidencias.</span>
+                                </li>
+                                <li>
+                                    <span class="feature-dot"></span>
+                                    <span>Integraciones con otros sistemas para evitar duplicar trabajos y datos.</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Panel 4 -->
+                        <div class="tab-panel" data-tab-panel="t4">
+                            <h3>Seguridad de nivel corporativo</h3>
+                            <p class="section-subtitle">
+                                Implementamos control de acceso por rol, trazabilidad completa de cambios e
+                                integración con tus sistemas de identidad (Azure AD, LDAP, SSO), alineados con
+                                buenas prácticas OWASP y las políticas de seguridad de tu organización.
+                            </p>
+                            <ul class="feature-list">
+                                <li>
+                                    <span class="feature-dot"></span>
+                                    <span>SSO con Azure AD, integración con LDAP y autenticación en dos pasos (2FA).</span>
+                                </li>
+                                <li>
+                                    <span class="feature-dot"></span>
+                                    <span>Restricción por roles de acciones, campos y colecciones sensibles.</span>
+                                </li>
+                                <li>
+                                    <span class="feature-dot"></span>
+                                    <span>Histórico de cambios y registro de accesos para auditoría y cumplimiento.</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Visual compartida para todos los tabs -->
+                        <div class="feature-visual">
+                            <div class="mini-window">
+                                <div class="mini-window-header">
+                                    <div class="mini-window-dots">
+                                        <span class="mini-dot"></span>
+                                        <span class="mini-dot"></span>
+                                        <span class="mini-dot"></span>
+                                    </div>
+                                    <div style="width:60%;height:7px;border-radius:999px;background:#4b5563;"></div>
+                                </div>
+                                <div class="mini-window-body">
+                                    <div class="mini-window-body-row"></div>
+                                    <div class="mini-window-body-row"></div>
+                                    <div class="mini-window-body-row"></div>
+                                </div>
+                                <span class="mini-badge">
+                                    <span style="width:8px;height:8px;border-radius:999px;background:#22c55e;"></span>
+                                    ERP antiguo → ERP moderno web
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- //carrusel (Proceso) -->
+        <section id="tour" class="section tour">
+            <div class="wrapper">
+                <div class="tour-layout">
+                    <div class="section-heading fade-in-up">
+                        <span class="section-eyebrow">Cómo trabajamos</span>
+                        <h2 class="section-title">Proceso de modernización sin parar tu negocio</h2>
+                        <p class="section-subtitle">
+                            Sabemos que tu ERP es crítico. Por eso trabajamos con un enfoque por fases, primero
+                            analizando, después modernizando módulos clave y finalmente desplegando de forma
+                            controlada, siempre con un entorno de pruebas y un plan de rollback.
+                        </p>
+                        <div style="margin-top:1rem;">
+                            <span class="badge-accent">
+                                <span style="width:6px;height:6px;border-radius:999px;background:#fb923c;"></span>
+                                Agenda una videollamada de 30 minutos para ver si encajamos
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="tour-carousel fade-in-up">
+                        <!-- Slide 1 -->
+                        <article class="tour-slide tour-slide--active" data-tour-index="0">
+                            <div class="tour-slide-tag">Paso 1</div>
+                            <h3 class="tour-slide-title">Diagnóstico de tu ERP y aplicaciones actuales</h3>
+                            <p class="tour-slide-text">
+                                Analizamos tu aplicación de gestión, tecnologías, módulos críticos, procesos que
+                                dependen de ella y puntos de dolor: tareas manuales, limitaciones, riesgos
+                                técnicos y de seguridad. El objetivo es tener una foto realista antes de tocar nada.
+                            </p>
+
+                            <div class="tour-slide-visual">
+                                <div>
+                                    <div class="tour-pill"></div>
+                                    <div class="tour-pill-secondary"></div>
+                                    <div class="tour-pill" style="margin-top:0.6rem;opacity:0.6;"></div>
+                                    <div class="tour-pill-secondary" style="width:55%;"></div>
+                                </div>
+                                <div class="tour-calendar">
+                                    <div class="tour-calendar-header">
+                                        <span class="tour-calendar-day">Reunión de descubrimiento</span>
+                                        <span class="tour-calendar-dot"></span>
+                                    </div>
+                                    <div class="tour-calendar-row"></div>
+                                    <div class="tour-calendar-row" style="width:75%;"></div>
+                                    <div class="tour-calendar-row" style="width:45%;"></div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Slide 2 -->
+                        <article class="tour-slide" data-tour-index="1">
+                            <div class="tour-slide-tag">Paso 2</div>
+                            <h3 class="tour-slide-title">Plan de modernización por fases</h3>
+                            <p class="tour-slide-text">
+                                Priorizamos módulos de mayor impacto y diseñamos una hoja de ruta realista:
+                                qué se moderniza primero, qué se mantiene, qué se integra y cómo se migra la
+                                información. Siempre buscando minimizar paradas y evitar “proyectos eternos”.
+                            </p>
+
+                            <div class="tour-slide-visual">
+                                <div>
+                                    <div class="tour-pill" style="background:linear-gradient(to right,#f97316,#fb7185);"></div>
+                                    <div class="tour-pill-secondary"></div>
+                                    <div class="tour-pill" style="margin-top:0.6rem;opacity:0.6;"></div>
+                                    <div class="tour-pill-secondary" style="width:45%;"></div>
+                                </div>
+                                <div class="tour-calendar" style="background:#fef3c7;">
+                                    <div class="tour-calendar-header">
+                                        <span class="tour-calendar-day" style="color:#b45309;">Fases y hitos</span>
+                                        <span class="tour-calendar-dot" style="background:#f97316;"></span>
+                                    </div>
+                                    <div class="tour-calendar-row" style="background:#fed7aa;"></div>
+                                    <div class="tour-calendar-row" style="width:55%;background:#fed7aa;"></div>
+                                    <div class="tour-calendar-row" style="width:35%;background:#fed7aa;"></div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Slide 3 -->
+                        <article class="tour-slide" data-tour-index="2">
+                            <div class="tour-slide-tag">Paso 3</div>
+                            <h3 class="tour-slide-title">Despliegue, formación y evolución continua</h3>
+                            <p class="tour-slide-text">
+                                Primero desplegamos en entorno de pruebas, formamos a usuarios clave, recogemos
+                                feedback y, cuando todo está validado, pasamos a producción. A partir de ahí, el
+                                sistema queda listo para seguir creciendo con nuevos módulos e integraciones.
+                            </p>
+
+                            <div class="tour-slide-visual">
+                                <div>
+                                    <div class="tour-pill" style="background:linear-gradient(to right,#4ade80,#22c55e);"></div>
+                                    <div class="tour-pill-secondary"></div>
+                                    <div class="tour-pill" style="margin-top:0.6rem;opacity:0.5;"></div>
+                                    <div class="tour-pill-secondary" style="width:60%;"></div>
+                                </div>
+                                <div class="tour-calendar" style="background:#e0f2fe;">
+                                    <div class="tour-calendar-header">
+                                        <span class="tour-calendar-day" style="color:#0369a1;">Go-live y soporte</span>
+                                        <span class="tour-calendar-dot" style="background:#0ea5e9;"></span>
+                                    </div>
+                                    <div class="tour-calendar-row" style="background:#7dd3fc;"></div>
+                                    <div class="tour-calendar-row" style="width:80%;background:#bfdbfe;"></div>
+                                    <div class="tour-calendar-row" style="width:40%;background:#bfdbfe;"></div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <div class="tour-controls">
+                            <div class="tour-buttons">
+                                <button class="tour-btn" data-tour-prev>
+                                    ← Anterior
+                                </button>
+                                <button class="tour-btn" data-tour-next>
+                                    Siguiente →
+                                </button>
+                            </div>
+                            <div class="tour-dots">
+                                <span class="tour-dot tour-dot--active" data-tour-dot="0"></span>
+                                <span class="tour-dot" data-tour-dot="1"></span>
+                                <span class="tour-dot" data-tour-dot="2"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- //Tecnología -->
+        <section id="download" class="section">
+            <div class="wrapper">
+                <div class="section-heading fade-in-up">
+                    <span class="section-eyebrow">Tecnología y entornos</span>
+                    <h2 class="section-title">Tecnología estándar, abierta y preparada para crecer</h2>
+                    <p class="section-subtitle">
+                        Trabajamos sobre una plataforma Java empresarial (OpenXava/XavaPro) que nos permite
+                        generar aplicaciones desde bases de datos existentes, desplegar en servidores estándar
+                        y soportar múltiples bases de datos corporativas sin atarte a tecnologías propietarias.
+                    </p>
+                </div>
+
+                <div class="platforms-grid fade-in-up">
+                    <article class="platform-card">
+                        <div class="platform-icon-badge">Java</div>
+                        <div class="platform-name">Backend Java · Spring Boot</div>
+                        <div class="platform-text">
+                            Arquitectura basada en Java y Spring Boot, fácil de mantener, extensible y preparada
+                            para integrarse con el resto de tu ecosistema tecnológico.
+                        </div>
+                        <a href="#" class="platform-link">Ver detalles técnicos</a>
+                    </article>
+
+                    <article class="platform-card">
+                        <div class="platform-icon-badge">OX</div>
+                        <div class="platform-name">OpenXava / XavaPro</div>
+                        <div class="platform-text">
+                            Plataforma de desarrollo rápido de aplicaciones de gestión complejas, con módulos de
+                            auditoría, seguridad, dashboards, calendario y multiempresa listos para usar.
+                        </div>
+                        <a href="#" class="platform-link">Ver capacidades</a>
+                    </article>
+
+                    <article class="platform-card">
+                        <div class="platform-icon-badge">DB</div>
+                        <div class="platform-name">Bases de datos corporativas</div>
+                        <div class="platform-text">
+                            Compatibilidad con PostgreSQL, MariaDB, Oracle, SQL Server y más, respetando tu
+                            infraestructura actual y tus políticas de base de datos.
+                        </div>
+                        <a href="#" class="platform-link">Compatibilidad BD</a>
+                    </article>
+
+                    <article class="platform-card">
+                        <div class="platform-icon-badge">Ops</div>
+                        <div class="platform-name">Infraestructura y despliegue</div>
+                        <div class="platform-text">
+                            Despliegue en Tomcat o contenedores, entornos de preproducción y producción separados
+                            y tareas programadas para integraciones y procesos nocturnos.
+                        </div>
+                        <a href="#" class="platform-link">Opciones de despliegue</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- //Formas de trabajo -->
+        <section id="pricing" class="section pricing">
+            <div class="wrapper">
+                <div class="section-heading fade-in-up">
+                    <span class="section-eyebrow">Formas de trabajo</span>
+                    <h2 class="section-title">Elige cómo empezar a modernizar tu ERP</h2>
+                    <p class="section-subtitle">
+                        Adaptamos el esfuerzo al momento en el que se encuentra tu organización: desde un
+                        diagnóstico acotado hasta proyectos de modernización por fases y servicios de evolución
+                        continua y soporte.
+                    </p>
+                </div>
+
+                <div class="pricing-toggle-row fade-in-up">
+                    <div class="billing-toggle" aria-label="Selector de facturación">
+                        <button class="billing-btn billing-btn--active" data-billing="yearly">Por proyecto</button>
+                        <button class="billing-btn" data-billing="monthly">Por servicio</button>
+                    </div>
+                    <div class="pricing-note">
+                        Te presentamos un rango orientativo y definimos el presupuesto final tras el
+                        diagnóstico inicial, en función del alcance y la complejidad de tu sistema.
+                    </div>
+                </div>
+
+                <div class="pricing-grid fade-in-up">
+                    <!-- Plan Diagnóstico -->
+                    <article class="pricing-card" data-plan="free">
+                        <h3 class="pricing-title">Diagnóstico inicial</h3>
+                        <div>
+                            <span class="pricing-price" data-price-yearly="Incluido" data-price-monthly="Incluido">Incluido</span>
+                            <span class="pricing-period"> / si avanzas con el proyecto</span>
+                        </div>
+                        <p class="pricing-small">
+                            Revisión de tu ERP actual, identificación de riesgos, oportunidades de mejora y
+                            propuesta de hoja de ruta por fases.
+                        </p>
+                        <ul class="pricing-list">
+                            <li>
+                                <span class="pricing-bullet"></span>
+                                <span>Sesión de descubrimiento con tu equipo de negocio y TI.</span>
+                            </li>
+                            <li>
+                                <span class="pricing-bullet"></span>
+                                <span>Informe de puntos de dolor y riesgos tecnológicos.</span>
+                            </li>
+                            <li>
+                                <span class="pricing-bullet"></span>
+                                <span>Propuesta de plan de modernización por módulos.</span>
+                            </li>
+                        </ul>
+                        <div class="pricing-cta">
+                            <button class="btn btn--ghost btn--full">Solicitar diagnóstico</button>
+                        </div>
+                    </article>
+
+                    <!-- Plan Modernización -->
+                    <article class="pricing-card pricing-card--highlight" data-plan="basic">
+                        <span class="pricing-chip">Más habitual</span>
+                        <h3 class="pricing-title">Proyecto de modernización</h3>
+                        <div>
+                            <span class="pricing-price" data-price-yearly="A medida" data-price-monthly="A medida">A medida</span>
+                            <span class="pricing-period"> / según alcance</span>
+                        </div>
+                        <p class="pricing-small">
+                            Modernización progresiva de módulos clave de tu ERP, con entorno de pruebas, plan
+                            de despliegue y acompañamiento cercano al negocio.
+                        </p>
+                        <ul class="pricing-list">
+                            <li>
+                                <span class="pricing-bullet"></span>
+                                <span>Modernización por fases para evitar paradas del negocio.</span>
+                            </li>
+                            <li>
+                                <span class="pricing-bullet"></span>
+                                <span>Implantación de dashboards, calendarios y automatizaciones.</span>
+                            </li>
+                            <li>
+                                <span class="pricing-bullet"></span>
+                                <span>Refuerzo de seguridad: roles, SSO, 2FA y auditoría.</span>
+                            </li>
+                            <li>
+                                <span class="pricing-bullet"></span>
+                                <span>Formación a usuarios clave y soporte en el go-live.</span>
+                            </li>
+                        </ul>
+                        <div class="pricing-cta">
+                            <button class="btn btn--primary btn--full">Hablar sobre tu proyecto</button>
+                        </div>
+                    </article>
+
+                    <!-- Plan Evolución -->
+                    <article class="pricing-card" data-plan="family">
+                        <h3 class="pricing-title">Evolución y soporte continuo</h3>
+                        <div>
+                            <span class="pricing-price" data-price-yearly="Mensual" data-price-monthly="Mensual">Mensual</span>
+                            <span class="pricing-period"> / según servicio</span>
+                        </div>
+                        <p class="pricing-small">
+                            Un equipo que conoce tu ERP y te acompaña a largo plazo con nuevas funcionalidades,
+                            mantenimiento, soporte y mejoras continuas.
+                        </p>
+                        <ul class="pricing-list">
+                            <li>
+                                <span class="pricing-bullet"></span>
+                                <span>Bolsa de horas o servicio gestionado según tu volumen.</span>
+                            </li>
+                            <li>
+                                <span class="pricing-bullet"></span>
+                                <span>Implementación de nuevas funcionalidades y módulos.</span>
+                            </li>
+                            <li>
+                                <span class="pricing-bullet"></span>
+                                <span>Optimización de rendimiento e integraciones existentes.</span>
+                            </li>
+                            <li>
+                                <span class="pricing-bullet"></span>
+                                <span>Acompañamiento en auditorías y cambios normativos.</span>
+                            </li>
+                            <li>
+                                <span class="pricing-bullet"></span>
+                                <span>Roadmap conjunto para seguir evolucionando tu sistema.</span>
+                            </li>
+                        </ul>
+                        <div class="pricing-cta">
+                            <button class="btn btn--ghost btn--full">Explorar opciones</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- //faq -->
+        <section id="faq" class="section">
+            <div class="wrapper">
+                <div class="faq-grid">
+                    <div class="section-heading fade-in-up">
+                        <span class="section-eyebrow">Preguntas frecuentes</span>
+                        <h2 class="section-title">Respuestas rápidas sobre la modernización de tu ERP</h2>
+                        <p class="section-subtitle">
+                            Si tu ERP funciona pero es frágil, difícil de mantener y nadie se atreve a tocarlo,
+                            probablemente ha llegado el momento de planificar su evolución. Aquí respondemos a
+                            algunas dudas habituales.
+                        </p>
+                    </div>
+
+                    <div class="fade-in-up">
+                        <article class="faq-item">
+                            <div class="faq-header">
+                                <div class="faq-question">
+                                    ¿Qué pasa si mi ERP es muy antiguo o está hecho a medida?
+                                </div>
+                                <div class="faq-toggle-icon">+</div>
+                            </div>
+                            <div class="faq-answer">
+                                <div class="faq-answer-inner">
+                                    Precisamente ese es nuestro escenario habitual. Analizamos la aplicación
+                                    actual, entendemos la lógica de negocio y migramos por fases los módulos
+                                    clave a una plataforma web moderna, manteniendo lo que funciona y
+                                    reforzando lo que se ha quedado corto.
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="faq-item">
+                            <div class="faq-header">
+                                <div class="faq-question">
+                                    ¿Tendré que parar el negocio para modernizar el sistema?
+                                </div>
+                                <div class="faq-toggle-icon">+</div>
+                            </div>
+                            <div class="faq-answer">
+                                <div class="faq-answer-inner">
+                                    No. Trabajamos con entornos de pruebas y despliegues planificados para
+                                    reducir al mínimo cualquier parada. Modernizamos por módulos y acordamos
+                                    ventanas de cambio contigo, de forma que el impacto en el día a día sea
+                                    controlado.
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="faq-item">
+                            <div class="faq-header">
+                                <div class="faq-question">
+                                    ¿Cómo mejoráis la seguridad y el control de accesos?
+                                </div>
+                                <div class="faq-toggle-icon">+</div>
+                            </div>
+                            <div class="faq-answer">
+                                <div class="faq-answer-inner">
+                                    Implantamos seguridad de nivel corporativo: roles detallados por acción y
+                                    dato, integración con Azure AD o LDAP para SSO, autenticación en dos pasos
+                                    (2FA) y módulos de auditoría que registran quién hace qué, cuándo y desde
+                                    dónde.
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="faq-item">
+                            <div class="faq-header">
+                                <div class="faq-question">
+                                    ¿Qué beneficios notaré a corto plazo al modernizar mi ERP?
+                                </div>
+                                <div class="faq-toggle-icon">+</div>
+                            </div>
+                            <div class="faq-answer">
+                                <div class="faq-answer-inner">
+                                    Menos tareas manuales, menos excels sueltos, más visibilidad en cuadros de
+                                    mando, menos errores en datos críticos y un sistema que tus equipos pueden
+                                    usar desde cualquier lugar con navegador, con mejor rendimiento y mejor
+                                    experiencia de usuario.
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- //footer -->
+    <footer class="footer">
+        <div class="wrapper">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-title">i4s</div>
+                    <p>
+                        Ayudamos a empresas que dependen de su software de gestión a modernizar sus ERPs y
+                        aplicaciones internas, aportando seguridad, automatización y visión en tiempo real
+                        sin perder la lógica de negocio que las hace únicas.
+                    </p>
+                </div>
+
+                <div>
+                    <div class="footer-title">Servicios</div>
+                    <ul class="footer-links">
+                        <li><a href="#overview">Modernización de ERP</a></li>
+                        <li><a href="#overview">Aplicaciones de gestión a medida</a></li>
+                        <li><a href="#overview">Integraciones y automatización</a></li>
+                        <li><a href="#tour">Acompañamiento y evolución</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <div class="footer-title">Recursos</div>
+                    <ul class="footer-links">
+                        <li><a href="#tour">Cómo trabajamos</a></li>
+                        <li><a href="#faq">Preguntas frecuentes</a></li>
+                        <li><a href="#">Casos de uso</a></li>
+                        <li><a href="#download">Tecnología</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <div class="footer-title">Empresa</div>
+                    <ul class="footer-links">
+                        <li><a href="#">Acerca de i4s</a></li>
+                        <li><a href="#">Privacidad</a></li>
+                        <li><a href="#">Términos</a></li>
+                        <li><a href="#faq">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© 2025 i4s · Integración for Sistemas. Todos los derechos reservados.</span>
+                <div class="footer-inline-links">
+                    <a href="#">Mapa del sitio</a>
+                    <a href="#">Cookies</a>
+                    <a href="#">Preferencias</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =========================================================
+         JS (FUNCIONALIDAD)
+         Archivo externo app.js
+    ========================================================== -->
+    <script src="app.js"></script>
+</body>
+</html>

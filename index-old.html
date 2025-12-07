@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- =========================================================
+         METADATOS BÁSICOS
+    ========================================================== -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prototipo Outlook - Lorem Ipsum</title>
+
+    <!-- Enlace al archivo de estilos externo -->
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page">
+
+    <!-- =========================================================
+         HTML (ESTRUCTURA)
+    ========================================================== -->
+
+    <!-- //cabecera -->
+    <header class="top-bar">
+        <div class="top-bar-inner">
+            <div class="top-bar-left">
+                <div class="logo-mark">M</div>
+                <div>
+                    <div class="logo-text-main">MailLorem</div>
+                    <div class="logo-text-sub">Lorem ipsum suite</div>
+                </div>
+            </div>
+
+            <nav class="top-bar-nav">
+                <a href="#overview" class="top-bar-link">Lorem</a>
+                <a href="#tour" class="top-bar-link">Ipsum</a>
+                <a href="#download" class="top-bar-link">Dolor</a>
+                <a href="#pricing" class="top-bar-link">Planes</a>
+                <a href="#faq" class="top-bar-link">FAQ</a>
+                <button class="top-bar-link top-bar-link--outline">Iniciar sesión</button>
+                <button class="top-bar-link top-bar-link--primary">Crear cuenta</button>
+            </nav>
+
+            <button class="top-bar-menu-toggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <!-- //menu móvil -->
+        <nav class="mobile-nav">
+            <a href="#overview">Información general</a>
+            <a href="#tour">Visita interactiva</a>
+            <a href="#download">Descargar app</a>
+            <a href="#pricing">Planes y precios</a>
+            <a href="#faq">Preguntas frecuentes</a>
+            <a href="#" class="mobile-nav-cta">Iniciar sesión</a>
+            <a href="#" class="mobile-nav-cta">Crear cuenta</a>
+        </nav>
+    </header>
+
+    <!-- //banner -->
+    <main>
+        <section class="hero">
+            <div class="wrapper">
+                <div class="hero-grid fade-in-up">
+                    <div>
+                        <div class="hero-pretitle">
+                            <span class="hero-pretag">Nuevo</span>
+                            <span>Lorem ipsum email & calendario</span>
+                        </div>
+
+                        <h1 class="hero-title">
+                            Lorem ipsum para tu correo y calendario diario
+                        </h1>
+
+                        <p class="hero-subtitle">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisquam vitae
+                            architecto, fugiat consequuntur numquam, illum obcaecati alias nulla.
+                        </p>
+
+                        <div class="hero-cta-row">
+                            <button class="btn btn--primary">
+                                Crear cuenta gratuita
+                            </button>
+                            <button class="btn btn--ghost">
+                                Ver planes y precios
+                            </button>
+                        </div>
+
+                        <p class="hero-note">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum, ducimus.
+                        </p>
+
+                        <div class="hero-badges">
+                            <span class="hero-badge">Lorem ipsum dolor sit amet</span>
+                            <span class="hero-badge">Dolor sit consectetur</span>
+                            <span class="hero-badge">Adipisicing elit alias</span>
+                        </div>
+                    </div>
+
+                    <!-- Simulación de la app -->
+                    <div>
+                        <div class="hero-card">
+                            <div class="hero-fade-circle"></div>
+                            <div class="hero-card-header">
+                                <div class="hero-card-title">Lorem inbox · Ipsum</div>
+                                <div class="hero-card-dots">
+                                    <span class="hero-card-dot"></span>
+                                    <span class="hero-card-dot"></span>
+                                    <span class="hero-card-dot"></span>
+                                </div>
+                            </div>
+                            <div class="hero-card-body">
+                                <div class="hero-mail-row">
+                                    <div class="hero-mail-pill"></div>
+                                    <div class="hero-mail-pill-small"></div>
+                                </div>
+                                <div class="hero-mail-row">
+                                    <div class="hero-mail-pill" style="opacity: 0.55;"></div>
+                                    <div class="hero-mail-pill-small" style="width: 55%;"></div>
+                                </div>
+                                <div class="hero-mail-row">
+                                    <div class="hero-mail-pill" style="opacity: 0.4;"></div>
+                                    <div class="hero-mail-pill-small" style="width: 40%;"></div>
+                                </div>
+                                <div class="hero-card-footer">
+                                    <div class="hero-chip">Lorem ipsum</div>
+                                    <div class="hero-chip">Dolor sit</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- //sub-navegación -->
+        <nav class="subnav">
+            <div class="subnav-inner">
+                <button class="subnav-link subnav-link--active" data-scroll-target="#overview">Información general</button>
+                <button class="subnav-link" data-scroll-target="#tour">Realizar la visita</button>
+                <button class="subnav-link" data-scroll-target="#download">Descargar la aplicación</button>
+                <button class="subnav-link" data-scroll-target="#pricing">Planes y precios</button>
+                <button class="subnav-link" data-scroll-target="#faq">Preguntas más frecuentes</button>
+            </div>
+        </nav>
+
+        <!-- //tabs ventajas -->
+        <section id="overview" class="section">
+            <div class="wrapper">
+                <div class="section-heading fade-in-up">
+                    <div class="section-eyebrow">Lorem overview</div>
+                    <h2 class="section-title">Tu correo, calendarios y contactos en un solo lugar</h2>
+                    <p class="section-subtitle">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim laborum expedita
+                        repellat, impedit amet dolorum quas dicta.
+                    </p>
+                </div>
+
+                <div class="tabs fade-in-up">
+                    <div class="tabs-header">
+                        <button class="tab-btn tab-btn--active" data-tab="t1">Juntos en un mismo lugar</button>
+                        <button class="tab-btn" data-tab="t2">Conecta tus cuentas</button>
+                        <button class="tab-btn" data-tab="t3">Escribe correos eficaces</button>
+                        <button class="tab-btn" data-tab="t4">Protege tu bandeja</button>
+                    </div>
+
+                    <div class="tabs-body">
+                        <!-- Panel 1 -->
+                        <div class="tab-panel tab-panel--active" data-tab-panel="t1">
+                            <h3>Lorem ipsum dolor sit amet</h3>
+                            <p class="section-subtitle">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat ratione
+                                reiciendis neque natus, voluptatum amet deleniti minima.
+                            </p>
+                            <ul class="feature-list">
+                                <li>
+                                    <span class="feature-dot"></span>
+                                    <span>Lorem ipsum dolor sit amet consectetur adipisicing elit.</span>
+                                </li>
+                                <li>
+                                    <span class="feature-dot"></span>
+                                    <span>Dolorum accusamus aspernatur numquam cumque facilis, molestias.</span>
+                                </li>
+                                <li>
+                                    <span class="feature-dot"></span>
+                                    <span>Alias laudantium eligendi, nesciunt porro error doloribus eveniet.</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Panel 2 -->
+                        <div class="tab-panel" data-tab-panel="t2">
+                            <h3>Dolor sit amet con varias cuentas</h3>
+                            <p class="section-subtitle">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet, maxime!
+                                Consequuntur, suscipit esse perspiciatis repellendus.
+                            </p>
+                            <ul class="feature-list">
+                                <li>
+                                    <span class="feature-dot"></span>
+                                    <span>Lorem ipsum dolor sit amet consequatur ratione facere.</span>
+                                </li>
+                                <li>
+                                    <span class="feature-dot"></span>
+                                    <span>Dolor sit amet illum, mayores veritatis quidem expedita.</span>
+                                </li>
+                                <li>
+                                    <span class="feature-dot"></span>
+                                    <span>Fugiat dignissimos aperiam, possimus nostrum natus eligendi.</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Panel 3 -->
+                        <div class="tab-panel" data-tab-panel="t3">
+                            <h3>Escribe correos más concisos</h3>
+                            <p class="section-subtitle">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Odio neque in nobis,
+                                tenetur nostrum vero optio.
+                            </p>
+                            <ul class="feature-list">
+                                <li>
+                                    <span class="feature-dot"></span>
+                                    <span>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</span>
+                                </li>
+                                <li>
+                                    <span class="feature-dot"></span>
+                                    <span>Consectetur adipisicing elit illo mayores eaque at laborum.</span>
+                                </li>
+                                <li>
+                                    <span class="feature-dot"></span>
+                                    <span>Reprehenderit qui fugit eum deleniti asperiores sint sapiente.</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Panel 4 -->
+                        <div class="tab-panel" data-tab-panel="t4">
+                            <h3>Seguridad lorem ipsum para tu correo</h3>
+                            <p class="section-subtitle">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt quae velit
+                                accusantium eius nulla assumenda.
+                            </p>
+                            <ul class="feature-list">
+                                <li>
+                                    <span class="feature-dot"></span>
+                                    <span>Lorem ipsum dolor sit amet deserunt facilis laborum explicabo.</span>
+                                </li>
+                                <li>
+                                    <span class="feature-dot"></span>
+                                    <span>Doloremque labore illo, nemo molestias cupiditate officiis harum.</span>
+                                </li>
+                                <li>
+                                    <span class="feature-dot"></span>
+                                    <span>Vero debitis libero nulla, consequuntur incidunt iusto ipsam.</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Visual compartida para todos los tabs -->
+                        <div class="feature-visual">
+                            <div class="mini-window">
+                                <div class="mini-window-header">
+                                    <div class="mini-window-dots">
+                                        <span class="mini-dot"></span>
+                                        <span class="mini-dot"></span>
+                                        <span class="mini-dot"></span>
+                                    </div>
+                                    <div style="width:60%;height:7px;border-radius:999px;background:#4b5563;"></div>
+                                </div>
+                                <div class="mini-window-body">
+                                    <div class="mini-window-body-row"></div>
+                                    <div class="mini-window-body-row"></div>
+                                    <div class="mini-window-body-row"></div>
+                                </div>
+                                <span class="mini-badge">
+                                    <span style="width:8px;height:8px;border-radius:999px;background:#22c55e;"></span>
+                                    Lorem ipsum badge
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- //carrusel (Visita) -->
+        <section id="tour" class="section tour">
+            <div class="wrapper">
+                <div class="tour-layout">
+                    <div class="section-heading fade-in-up">
+                        <span class="section-eyebrow">Realizar la visita</span>
+                        <h2 class="section-title">Ver lorem ipsum en acción</h2>
+                        <p class="section-subtitle">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio, tempora numquam!
+                            Ex, voluptatum deleniti velit cumque officia at labore.
+                        </p>
+                        <div style="margin-top:1rem;">
+                            <span class="badge-accent">
+                                <span style="width:6px;height:6px;border-radius:999px;background:#fb923c;"></span>
+                                Demo interactiva lorem
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="tour-carousel fade-in-up">
+                        <!-- Slide 1 -->
+                        <article class="tour-slide tour-slide--active" data-tour-index="0">
+                            <div class="tour-slide-tag">Paso 1</div>
+                            <h3 class="tour-slide-title">Optimiza diferentes cuentas en un solo lugar</h3>
+                            <p class="tour-slide-text">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit iure
+                                reprehenderit, perferendis amet sequi itaque cumque quasi voluptatibus.
+                            </p>
+
+                            <div class="tour-slide-visual">
+                                <div>
+                                    <div class="tour-pill"></div>
+                                    <div class="tour-pill-secondary"></div>
+                                    <div class="tour-pill" style="margin-top:0.6rem;opacity:0.6;"></div>
+                                    <div class="tour-pill-secondary" style="width:55%;"></div>
+                                </div>
+                                <div class="tour-calendar">
+                                    <div class="tour-calendar-header">
+                                        <span class="tour-calendar-day">Lorem · Ipsum</span>
+                                        <span class="tour-calendar-dot"></span>
+                                    </div>
+                                    <div class="tour-calendar-row"></div>
+                                    <div class="tour-calendar-row" style="width:75%;"></div>
+                                    <div class="tour-calendar-row" style="width:45%;"></div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Slide 2 -->
+                        <article class="tour-slide" data-tour-index="1">
+                            <div class="tour-slide-tag">Paso 2</div>
+                            <h3 class="tour-slide-title">Envía correos como un profesional</h3>
+                            <p class="tour-slide-text">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore iusto modi
+                                pariatur aspernatur eos ipsum commodi impedit tempora.
+                            </p>
+
+                            <div class="tour-slide-visual">
+                                <div>
+                                    <div class="tour-pill" style="background:linear-gradient(to right,#f97316,#fb7185);"></div>
+                                    <div class="tour-pill-secondary"></div>
+                                    <div class="tour-pill" style="margin-top:0.6rem;opacity:0.6;"></div>
+                                    <div class="tour-pill-secondary" style="width:45%;"></div>
+                                </div>
+                                <div class="tour-calendar" style="background:#fef3c7;">
+                                    <div class="tour-calendar-header">
+                                        <span class="tour-calendar-day" style="color:#b45309;">Dolor · Sit</span>
+                                        <span class="tour-calendar-dot" style="background:#f97316;"></span>
+                                    </div>
+                                    <div class="tour-calendar-row" style="background:#fed7aa;"></div>
+                                    <div class="tour-calendar-row" style="width:55%;background:#fed7aa;"></div>
+                                    <div class="tour-calendar-row" style="width:35%;background:#fed7aa;"></div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Slide 3 -->
+                        <article class="tour-slide" data-tour-index="2">
+                            <div class="tour-slide-tag">Paso 3</div>
+                            <h3 class="tour-slide-title">Accede fácilmente a tus archivos y eventos</h3>
+                            <p class="tour-slide-text">
+                                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatibus, libero
+                                architecto. Iusto cupiditate repellendus ipsum.
+                            </p>
+
+                            <div class="tour-slide-visual">
+                                <div>
+                                    <div class="tour-pill" style="background:linear-gradient(to right,#4ade80,#22c55e);"></div>
+                                    <div class="tour-pill-secondary"></div>
+                                    <div class="tour-pill" style="margin-top:0.6rem;opacity:0.5;"></div>
+                                    <div class="tour-pill-secondary" style="width:60%;"></div>
+                                </div>
+                                <div class="tour-calendar" style="background:#e0f2fe;">
+                                    <div class="tour-calendar-header">
+                                        <span class="tour-calendar-day" style="color:#0369a1;">Ipsum · Agenda</span>
+                                        <span class="tour-calendar-dot" style="background:#0ea5e9;"></span>
+                                    </div>
+                                    <div class="tour-calendar-row" style="background:#7dd3fc;"></div>
+                                    <div class="tour-calendar-row" style="width:80%;background:#bfdbfe;"></div>
+                                    <div class="tour-calendar-row" style="width:40%;background:#bfdbfe;"></div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <div class="tour-controls">
+                            <div class="tour-buttons">
+                                <button class="tour-btn" data-tour-prev>
+                                    ← Anterior
+                                </button>
+                                <button class="tour-btn" data-tour-next>
+                                    Siguiente →
+                                </button>
+                            </div>
+                            <div class="tour-dots">
+                                <span class="tour-dot tour-dot--active" data-tour-dot="0"></span>
+                                <span class="tour-dot" data-tour-dot="1"></span>
+                                <span class="tour-dot" data-tour-dot="2"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- //descargas -->
+        <section id="download" class="section">
+            <div class="wrapper">
+                <div class="section-heading fade-in-up">
+                    <span class="section-eyebrow">Descargar la aplicación</span>
+                    <h2 class="section-title">Lorem ipsum estés donde estés</h2>
+                    <p class="section-subtitle">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem sapiente doloremque,
+                        ducimus consequatur ipsam laborum explicabo autem.
+                    </p>
+                </div>
+
+                <div class="platforms-grid fade-in-up">
+                    <article class="platform-card">
+                        <div class="platform-icon-badge">W</div>
+                        <div class="platform-name">En Windows</div>
+                        <div class="platform-text">
+                            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eos, voluptatum.
+                        </div>
+                        <a href="#" class="platform-link">Descargar</a>
+                    </article>
+
+                    <article class="platform-card">
+                        <div class="platform-icon-badge"></div>
+                        <div class="platform-name">En Mac</div>
+                        <div class="platform-text">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum, inventore.
+                        </div>
+                        <a href="#" class="platform-link">Descargar</a>
+                    </article>
+
+                    <article class="platform-card">
+                        <div class="platform-icon-badge">iOS</div>
+                        <div class="platform-name">En iOS</div>
+                        <div class="platform-text">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi, vitae.
+                        </div>
+                        <a href="#" class="platform-link">Descargar</a>
+                    </article>
+
+                    <article class="platform-card">
+                        <div class="platform-icon-badge">Android</div>
+                        <div class="platform-name">En Android</div>
+                        <div class="platform-text">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe, quas.
+                        </div>
+                        <a href="#" class="platform-link">Descargar</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- //pricing -->
+        <section id="pricing" class="section pricing">
+            <div class="wrapper">
+                <div class="section-heading fade-in-up">
+                    <span class="section-eyebrow">Planes y precios</span>
+                    <h2 class="section-title">Lorem ipsum es mejor con nuestra suite</h2>
+                    <p class="section-subtitle">
+                        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eaque, commodi natus.
+                    </p>
+                </div>
+
+                <div class="pricing-toggle-row fade-in-up">
+                    <div class="billing-toggle" aria-label="Selector de facturación">
+                        <button class="billing-btn billing-btn--active" data-billing="yearly">Anualmente</button>
+                        <button class="billing-btn" data-billing="monthly">Mensualmente</button>
+                    </div>
+                    <div class="pricing-note">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio, mollitia.
+                    </div>
+                </div>
+
+                <div class="pricing-grid fade-in-up">
+                    <!-- Plan Free -->
+                    <article class="pricing-card" data-plan="free">
+                        <h3 class="pricing-title">Lorem Free</h3>
+                        <div>
+                            <span class="pricing-price" data-price-yearly="0€" data-price-monthly="0€">0€</span>
+                            <span class="pricing-period"> / siempre</span>
+                        </div>
+                        <p class="pricing-small">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed, numquam.
+                        </p>
+                        <ul class="pricing-list">
+                            <li>
+                                <span class="pricing-bullet"></span>
+                                <span>Lorem ipsum dolor sit amet</span>
+                            </li>
+                            <li>
+                                <span class="pricing-bullet"></span>
+                                <span>Dolor sit amet consectetur elit</span>
+                            </li>
+                            <li>
+                                <span class="pricing-bullet"></span>
+                                <span>Adipisicing elit expedita optio</span>
+                            </li>
+                        </ul>
+                        <div class="pricing-cta">
+                            <button class="btn btn--ghost btn--full">Crear cuenta gratuita</button>
+                        </div>
+                    </article>
+
+                    <!-- Plan Basic -->
+                    <article class="pricing-card pricing-card--highlight" data-plan="basic">
+                        <span class="pricing-chip">Más popular</span>
+                        <h3 class="pricing-title">Lorem Basic</h3>
+                        <div>
+                            <span class="pricing-price" data-price-yearly="20€" data-price-monthly="2€">20€</span>
+                            <span class="pricing-period"> / año</span>
+                        </div>
+                        <p class="pricing-small">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum, cum.
+                        </p>
+                        <ul class="pricing-list">
+                            <li>
+                                <span class="pricing-bullet"></span>
+                                <span>Lorem ipsum dolor sit amet</span>
+                            </li>
+                            <li>
+                                <span class="pricing-bullet"></span>
+                                <span>Dolor sit amet consectetur elit</span>
+                            </li>
+                            <li>
+                                <span class="pricing-bullet"></span>
+                                <span>Adipisicing elit expedita optio</span>
+                            </li>
+                            <li>
+                                <span class="pricing-bullet"></span>
+                                <span>Repudiandae aspernatur debitis fuga</span>
+                            </li>
+                        </ul>
+                        <div class="pricing-cta">
+                            <button class="btn btn--primary btn--full">Comprar ahora</button>
+                        </div>
+                    </article>
+
+                    <!-- Plan Family -->
+                    <article class="pricing-card" data-plan="family">
+                        <h3 class="pricing-title">Lorem Familia</h3>
+                        <div>
+                            <span class="pricing-price" data-price-yearly="129€" data-price-monthly="13€">129€</span>
+                            <span class="pricing-period"> / año</span>
+                        </div>
+                        <p class="pricing-small">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores, voluptate.
+                        </p>
+                        <ul class="pricing-list">
+                            <li>
+                                <span class="pricing-bullet"></span>
+                                <span>Lorem ipsum dolor sit amet</span>
+                            </li>
+                            <li>
+                                <span class="pricing-bullet"></span>
+                                <span>Dolor sit amet consectetur elit</span>
+                            </li>
+                            <li>
+                                <span class="pricing-bullet"></span>
+                                <span>Adipisicing elit expedita optio</span>
+                            </li>
+                            <li>
+                                <span class="pricing-bullet"></span>
+                                <span>Officiis totam vero cupiditate</span>
+                            </li>
+                            <li>
+                                <span class="pricing-bullet"></span>
+                                <span>Maxime, inventore amet iusto</span>
+                            </li>
+                        </ul>
+                        <div class="pricing-cta">
+                            <button class="btn btn--ghost btn--full">Comprar ahora</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- //faq -->
+        <section id="faq" class="section">
+            <div class="wrapper">
+                <div class="faq-grid">
+                    <div class="section-heading fade-in-up">
+                        <span class="section-eyebrow">Preguntas frecuentes</span>
+                        <h2 class="section-title">Respuestas rápidas sobre lorem ipsum</h2>
+                        <p class="section-subtitle">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic, earum mollitia
+                            adipisci ullam illum accusamus assumenda.
+                        </p>
+                    </div>
+
+                    <div class="fade-in-up">
+                        <article class="faq-item">
+                            <div class="faq-header">
+                                <div class="faq-question">
+                                    Lorem ipsum dolor sit amet?
+                                </div>
+                                <div class="faq-toggle-icon">+</div>
+                            </div>
+                            <div class="faq-answer">
+                                <div class="faq-answer-inner">
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur aliquam
+                                    veritatis, numquam odit impedit possimus deserunt sed quam dolore.
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="faq-item">
+                            <div class="faq-header">
+                                <div class="faq-question">
+                                    Dolor sit amet consectetur adipisicing elit?
+                                </div>
+                                <div class="faq-toggle-icon">+</div>
+                            </div>
+                            <div class="faq-answer">
+                                <div class="faq-answer-inner">
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam, dolores?
+                                    Assumenda voluptatum fuga dolores numquam!
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="faq-item">
+                            <div class="faq-header">
+                                <div class="faq-question">
+                                    Quisquam, natus obcaecati aliquam facere?
+                                </div>
+                                <div class="faq-toggle-icon">+</div>
+                            </div>
+                            <div class="faq-answer">
+                                <div class="faq-answer-inner">
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus vero
+                                    eveniet nobis veniam quae deleniti perspiciatis, iusto alias.
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="faq-item">
+                            <div class="faq-header">
+                                <div class="faq-question">
+                                    Est doloribus nemo cupiditate ratione?
+                                </div>
+                                <div class="faq-toggle-icon">+</div>
+                            </div>
+                            <div class="faq-answer">
+                                <div class="faq-answer-inner">
+                                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aliquid,
+                                    eveniet! Aliquam excepturi nulla earum voluptate perferendis.
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- //footer -->
+    <footer class="footer">
+        <div class="wrapper">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-title">MailLorem</div>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet assumenda molestias
+                        doloribus eos quis voluptatem.
+                    </p>
+                </div>
+
+                <div>
+                    <div class="footer-title">Producto</div>
+                    <ul class="footer-links">
+                        <li><a href="#">Correo lorem</a></li>
+                        <li><a href="#">Calendario ipsum</a></li>
+                        <li><a href="#">Contactos dolor</a></li>
+                        <li><a href="#">Tareas sit</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <div class="footer-title">Recursos</div>
+                    <ul class="footer-links">
+                        <li><a href="#">Guías lorem</a></li>
+                        <li><a href="#">Centro de ayuda</a></li>
+                        <li><a href="#">Comunidad</a></li>
+                        <li><a href="#">Noticias</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <div class="footer-title">Empresa</div>
+                    <ul class="footer-links">
+                        <li><a href="#">Acerca de</a></li>
+                        <li><a href="#">Privacidad</a></li>
+                        <li><a href="#">Términos</a></li>
+                        <li><a href="#">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© 2025 MailLorem. Lorem ipsum dolor sit amet.</span>
+                <div class="footer-inline-links">
+                    <a href="#">Mapa del sitio</a>
+                    <a href="#">Cookies</a>
+                    <a href="#">Preferencias</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =========================================================
+         JS (FUNCIONALIDAD)
+         Archivo externo app.js
+    ========================================================== -->
+    <script src="app.js"></script>
+</body>
+</html>
